@@ -34,7 +34,8 @@
                 {
                     "type": "git",
                     "url": "https://gitlab.com/rpdev/opentodolist.git",
-                    "commit": "fa86bffe5b7c84c76ebc3d12a870ee4d512f23cb"
+                    "commit": "01631553920c8f37886e77f406e3b78c9557d361",
+                    "tag": "3.53.0"
                 }
             ]
         }
